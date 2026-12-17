@@ -53,7 +53,7 @@ Desenvolvedor back-end com foco em sistemas eficientes, seguros e bem estruturad
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Guttss/project-pao-fresquim">
-        <img src="assets/padaria.png" alt="Padaria Pão Fresquim" width="100%">
+        <img src="assets/padaria.webp" alt="Padaria Pão Fresquim" width="100%">
       </a>
       <h3>🥖 Padaria Pão Fresquim</h3>
       <p>Sistema criado para resolver a necessidade de um empresário que tem uma padaria e não tinha acesso nem controle total do seu negócio.</p>
@@ -62,7 +62,7 @@ Desenvolvedor back-end com foco em sistemas eficientes, seguros e bem estruturad
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Guttss/breakout-atari-ia">
-        <img src="assets/atari.png" alt="Atari-Breakout com IA" width="100%">
+        <img src="assets/atari.webp" alt="Atari-Breakout com IA" width="100%">
       </a>
       <h3>🎮 Atari-Breakout</h3>
       <p>Jogo em que a IA é treinada quantas vezes o usuário quiser, e também é possível disputar uma partida contra ela.</p>
@@ -71,7 +71,7 @@ Desenvolvedor back-end com foco em sistemas eficientes, seguros e bem estruturad
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/YagoFRodrigues/DeliciasGourmetMr">
-        <img src="assets/delicias.png" alt="Delícias Gourmet" width="100%">
+        <img src="assets/delicias.webp" alt="Delícias Gourmet" width="100%">
       </a>
       <h3>🍰 Delícias Gourmet</h3>
       <p>Landing page e catálogo virtual de doces artesanais, com foco em design atraente e boa experiência do usuário.</p>
